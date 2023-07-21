@@ -21,3 +21,13 @@
 * Due to the strange world-height flattening, I've partially edited the Biome Parameters to make some of the underground biomes (specifically the deep dark) generate close to how it normally would.
 * It seems that Desert Temple's and Jungle Temple's generation is linked to sea-level. I had to make identical custom structures in order for them to generate.
 * Nether Fossils are the same way, which is strange. I tried the custom structure approach with them, but it didn't work properly because they would generate in lava and stick out.
+
+# FAQ
+| Question       | Answer         |
+| ------------- |:-------------:|
+| "Why does X structure spawn in bedrock/below bedrock?"     | **It is unchangable using a Datapack** |
+| "Will I die/can I build under the bedrock?"     | **You won't die, and you can build! The true bottom is still at y=-64.** |
+|   "Why is the world at y=64?"   | **Some structures won't spawn below that y-level, like Mansions.**      |
+| "Why don't geodes/spawners spawn in the Classic Superflat?" | **There is sadly not enough terrain for them to generate.**    |
+| "Why does the End not generate as a perfect flat plane?"     | **End cities generate at y=64, the End Spawn Platform generates at y=50. Datapacks can't change this, so either no End Cities or spawn below the bedrock.**         |
+|   "Are All Advancements possible on these?"   | **Yes! You should try to get them all ;). It can be quite the challenge on Superflat Classic, but the other versions are easier.**      |
