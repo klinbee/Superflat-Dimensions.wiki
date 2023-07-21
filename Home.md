@@ -1,7 +1,7 @@
 # Technical Details of the Datapack
 
 ### About the Classic Superflat Versions:
-* Mansions, Monuments, Strongholds, Mineshafts, End Cities and Nether Fossils[^2], all have hard-coded heights of generation, so they cannot be moved with a Datapack.  
+* Mansions, Monuments, Strongholds, Mineshafts, End Cities and Nether Fossils[^1], all have hard-coded heights of generation, so they cannot be moved with a Datapack.  
   * This is why the Superflat world generates at the height that it does. If were much lower, Mansions wouldn't generate.
   * This is also why Monuments cut through the bedrock, Strongholds and Mineshafts are under the bedrock. This presents an interesting challenge to the player, and is kind of funny.
     * Don't worry though! The true bottom of the world is at y =-64, so you can safely live, place blocks, and mine under the bedrock!
@@ -31,3 +31,5 @@
 | "Why don't geodes/spawners spawn in the Classic Superflat?" | **There is sadly not enough terrain for them to generate.**    |
 | "Why does the End not generate as a perfect flat plane?"     | **End cities generate at y=64, the End Spawn Platform generates at y=50. Datapacks can't change this, so either no End Cities or spawn below the bedrock.**         |
 |   "Are All Advancements possible on these?"   | **Yes! You should try to get them all ;). It can be quite the challenge on Superflat Classic, but the other versions are easier.**      |
+
+[^1]: Nether Fossils are for some reason are considered a structure in the code.
