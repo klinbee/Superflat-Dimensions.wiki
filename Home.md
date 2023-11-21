@@ -1,4 +1,4 @@
-# Technical Details of the Data {ack
+# Technical Details of the Data Pack
 
 ### About the Superflat Dimensions Versions:
 * Mansions, Monuments, Strongholds, Mineshafts, End Cities, and Fortresses all have hard-coded heights of generation, so they cannot be moved with a Data Pack.  
